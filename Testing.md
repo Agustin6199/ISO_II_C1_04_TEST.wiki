@@ -13,6 +13,8 @@ El diseño de los diferentes casos de prueba implementados está explicado en el
 
 [Documento de diseño de los casos de prueba](https://drive.google.com/file/d/12rjGJq5cxIteRFggVwpLh2M1TvXoIc7D/view?usp=sharing)
 
+[Documento de diseño de los casos de prueba V1.2](https://drive.google.com/file/d/1TG-zMF2RlHhDNEw_8dN1KinLN8I0Tuoz/view?usp=sharing)
+
 Una vez se implementaron todos los casos de prueba, y se realizó el merge de todas las ramas con la rama master, se procedió a generar los reports indicados para la práctica, mediante la ejecución del comando mvn site:site sobre el proyecto. Los reports generados se pueden ver en el siguiente enlace:
 
 Report Testing
