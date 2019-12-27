@@ -5,4 +5,3 @@ Los alumnos que han realizado esta práctica son los siguientes:
 * Pedro Millán Álvarez
 * Laura Muñoz Jávega
 * Alberto Sánchez Corral
-
