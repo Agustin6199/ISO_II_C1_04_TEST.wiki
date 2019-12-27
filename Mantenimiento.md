@@ -15,3 +15,31 @@ Con el Plan de Mantenimiento especificado se creo una rama en Github denominada 
 
 ### Comparación reports antes y después del mantenimiento
 
+Tras realizar y seguir nuestro plan de mantenimiento, os mostraremos una comparativa de los cambios que se han realizado.
+
+-En el plugin de FindBugs :
+
+[Imagen del plugin FindBugs antes del mantenimiento  ](https://drive.google.com/open?id=1nsG-928j5OvLAWc7GiXJ0he__F0cpV_a)
+
+[Imagen del plugin FindBugs después del mantenimiento ](https://drive.google.com/open?id=1LK-fKk2FsJEhw23vwr_6iZAbpdP2VAZV)
+
+Como se puede observar al principio había 7 bugs. Tras seguir el plan de mantenimiento donde explicamos la solución a seguir para resolver uno de los bugs, se puede observar que cumple satisfactoriamente, con lo que ahora solo hay 6.
+
+-En el plugin Surefire Report:
+
+[Imagen del plugin Surefire Report antes del manteminiento ](https://drive.google.com/open?id=1SMwUyrR-kaYlLr6UDgKSqnwb3FAkQc8C)
+
+[Imagen del plugin Surefire Report  depués del mantemiento ](https://drive.google.com/open?id=1xgzIbTHBAIpBXzp0mysdJ0n7NFCCQ1kI)
+
+Como se puede  observar en la imagen de antes del mantenimiento, nos encontramos con 123 test y en la de después con 124 test, se debe a que uno de los test generados producía un error, y en el plan de manteamiento se explica el proceso a seguir para la resolución  de este problema y que es resuelto satisfactoriamente.
+
+-En el plugin Checkstyle:
+
+[Imagen del plugin Checkstyle antes del mantenimiento ](https://drive.google.com/open?id=1JGg1wEq8omHtkGI-o04z-BmRpPyuC1M7)
+
+[Imagen del plugin Checkstyle después del mantenimiento ](https://drive.google.com/open?id=14d8o9UcuhmGbd83D-fDK75n6-1mAihtx)
+
+Como se puede observar tras seguir nuestro plan de manteamiento se han corregido una cantidad notable de errores recogidos en este plugin, pasando de 656 a 650. 
+
+Todas las soluciones a estos errores están documentadas y explicadas en nuestro  [Plan de Mantenimiento](https://drive.google.com/file/d/1ILKzhSkVNeoyO4cwQ_nZWaYOMM0Xxqya/view?usp=sharing)
+
