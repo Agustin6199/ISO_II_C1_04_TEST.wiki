@@ -23,7 +23,7 @@ Tras realizar y seguir nuestro plan de mantenimiento, os mostraremos una compara
 
 [Imagen del plugin FindBugs después del mantenimiento ](https://drive.google.com/open?id=1LK-fKk2FsJEhw23vwr_6iZAbpdP2VAZV)
 
-Como se puede observar al principio había 7 bugs. Tras seguir el plan de mantenimiento donde explicamos la solución a seguir para resolver uno de los bugs, se puede observar que cumple satisfactoriamente, con lo que ahora solo hay 6.
+Como se puede observar al principio había 7 bugs. Tras seguir el plan de mantenimiento donde explicamos la solución a seguir para resolver uno de los bugs, se puede observar que se cumple satisfactoriamente, con lo que ahora solo hay 6.
 
 -En el plugin Surefire Report:
 
