@@ -13,6 +13,8 @@ El diseño de los diferentes casos de prueba implementados está explicado en el
 
 [Documento de diseño de los casos de prueba](https://drive.google.com/file/d/12rjGJq5cxIteRFggVwpLh2M1TvXoIc7D/view?usp=sharing)
 
+Debido a no superar el objetivo, el cual era asegurar como mínimo un 75% de cobertura, diseñamos mas casos de prueba a fin de conseguirlo, los cuales se especifican en el siguiente documento. Y obtuvimos un 80% de cobertura.
+
 [Documento de diseño de los casos de prueba V1.2](https://drive.google.com/file/d/1TG-zMF2RlHhDNEw_8dN1KinLN8I0Tuoz/view?usp=sharing)
 
 Una vez se implementaron todos los casos de prueba, y se realizó el merge de todas las ramas con la rama master, se procedió a generar los reports indicados para la práctica, mediante la ejecución del comando mvn site:site sobre el proyecto. Estos se pueden reports de testing se pueden generar a partir del proyecto del siguiente commit:
